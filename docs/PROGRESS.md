@@ -5,3 +5,7 @@
   ## 7 Nov 2026
   - Interviewed as the customer and drafted the PRD (docs/PRD.md)
   - Next: review and merge the PRD, then start the technical design doc and ADRs
+  ## 28 Dec 2026
+  - Back after a break
+  - Chose Node.js + Express + PostgreSQL (ADR-001)
+  - Next: ADR-002 for the decision of hosting.
