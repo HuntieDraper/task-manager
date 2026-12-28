@@ -23,7 +23,7 @@ SQLite: A single file on a disk. Makes it awkward when free hosts wipe the disk 
 Positives:
 - The user check occurs on my server. The browser never holds database credentials, keeping data secured and US-03 enforceable.
 - Core logic is testable in node.js.
-- I have design and create the API, tables, and queries myself, helping my learning.
+- I design and create the API, tables, and queries myself, helping my learning.
 
 Negatives:
 - Security is my job. I need to prevent SQL injection and XSS, and validate inputs. I also need to hash passwords.
