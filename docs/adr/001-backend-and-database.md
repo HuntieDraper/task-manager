@@ -1,6 +1,6 @@
 # ADR-001: Backend and database
 
-Status: Proposed
+Status: Accepted
 Date: 2026-12-28
 
 ## Context
@@ -15,9 +15,17 @@ I chose node.js as the server is in JavaScript, allowing me to reinforce my lear
 Express is the smallest and most common Node web framework, allowing me to see how requests and responses work.
 
 ## Alternatives considered
-Supabase: Pauses after inactivity, which can be frustrating. It also has a database limit.
+Supabase: Supabase creates the API and login for me, which skips the learning I'm after.
 Firebase: Firebase is NoSQL, but our database is relational and requires it. It also removes the SQL practice I need.
 SQLite: A single file on a disk. Makes it awkward when free hosts wipe the disk on restart.
 
 ## Consequences
-With this decision, I will have to handle login and password hashing myself.
+Positives:
+- The user check occurs on my server. The browser never holds database credentials, keeping data secured and US-03 enforceable.
+- Core logic is testable in node.js.
+- I have design and create the API, tables, and queries myself, helping my learning.
+
+Negatives:
+- Security is my job. I need to prevent SQL injection and XSS, and validate inputs. I also need to hash passwords.
+- As I have to build everything myself, it will be a slower process.
+- Hosting for $0, so stuck with free tiers. Free servers often sleep when idle, causing slow loads.
