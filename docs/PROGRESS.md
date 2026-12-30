@@ -9,3 +9,5 @@
   - Back after a break
   - Chose Node.js + Express + PostgreSQL (ADR-001)
   - Next: ADR-002 for the decision of hosting.
+  ## 31 Dec 2026
+  - Chose Render and Neon for hosting (ADR-002)
