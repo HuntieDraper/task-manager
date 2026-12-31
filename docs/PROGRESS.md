@@ -12,4 +12,4 @@
   ## 31 Dec 2026
   - Chose Render and Neon for hosting (ADR-002)
   - Made decisions for authentication (ADR-003)
-  - Next: TBC
+  - Next: ADR-004 on soft delete.
