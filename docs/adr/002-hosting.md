@@ -1,6 +1,6 @@
 # ADR-002: Hosting
 
-Status: Proposed
+Status: Accepted
 Date: 2026-12-31
 
 ## Context
