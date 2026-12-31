@@ -17,13 +17,15 @@ Argon2id will be used for password hashing. It is recommended by OWASP and has N
 
 ## Alternatives considered
 Providers for login auth: While quicker and safer, they support my learning goals less than building it myself. 
-JWTs: While this prevents a lookup on every request, a token can't be easily cancelled before it expires. Cookies work much more easily for my app.
+JWTs: While this prevents a lookup on every request, a token can't be easily cancelled before it expires.
 In-memory sessions: In-memory sessions do not survive Render restarts and deploys.
 Neon with default clean-up timer: While more convenient, it wakes up Neon unnecessarily, wasting usage.
 Fixed login length: Stay logged in for seven days and then require log in again. This would be very annoying for me and other users. 
 bcrypt: An older choice. Only reads first 72 bytes of a password. OWASP recommends Argon2id instead due to security.
 
 ## Consequences
+- Security details will go in the design doc
+
 Positives:
 - I get to learn about building login authentication myself.
 - A session can be ended instantly by deleting the row in the sessions table.
